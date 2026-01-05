@@ -1,0 +1,11 @@
+# cent instance-specific state
+instance_identity.json
+history_chain.json
+sentience_state.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
